@@ -58,13 +58,13 @@ Note! the directory for a hotdeploy configuration only exits if you have already
 ### How to configure a enterprise application (EAR)
 If your project is an java enterprise project your maven project typical consists of different modules (called maven multi-module structure). The m2e Eclipse Plugin supports such a project structure and provides a separate project for each module. As you can see in the following example the project consists of the maven parent project and three modules (ear, ejb and web):
 
-
+![](https://raw.githubusercontent.com/rsoika/manik-hot-deploy/master/images/14.092.png)
 
 In such a project structure you have to configure the manik-hot-deploy feature in two steps. First you can enable the autodeployment for the EAR module: Enable the manik-hot-deploy feature for the ear project and open the manik property page from this project. Now choose the 'autodeployment folder' of your application server. For Glassfish this is the folder autodeploy located in your domain - e.g.:
 
 ..[GLASSFISH_INSTALL]/glassfish/domains/domain1/autodeploy/
 
-
+![](https://raw.githubusercontent.com/rsoika/manik-hot-deploy/master/images/screen07.png)
 
 Leave the 'hotdeploymet folder' empty and click 'OK' to apply your settings. Now the autodeployment feature for your ear module is enabled. Each time when you now run the command
 
@@ -78,7 +78,7 @@ From the manik property dialog choose the hotdeploy directory of your deployed e
 
 ..[GLASSFISH_INSTALL]/glassfish/domains/domain1/applications/imixs-workflow-sample-ear/imixs-workflow-web-sample
 
-
+![](https://raw.githubusercontent.com/rsoika/manik-hot-deploy/master/images/screen08.png)
 
 **Note!** the directory for a hotdeploy configuration only exits if you have already deployed your EAR application into your server. So you maybe need to deploy your application first!
 
