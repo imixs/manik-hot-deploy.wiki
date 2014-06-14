@@ -32,7 +32,9 @@ It is recommended to install also the m2Eclipse Plugin
 ## Enable the manik-hot-deploy feature
 After you have installed the manik-hot-deploy plugin you can enable the feature choosing the context menu option of your project: "Manik hot deployment -> enable/disable"
 
+![xxx](asdfx)
 
+![https://raw.githubusercontent.com/rsoika/manik-hot-deploy/master/images/14.091.png](https://raw.githubusercontent.com/rsoika/manik-hot-deploy/master/images/14.091.png)
 
 After you have enabled the manik-hot-deploy feature you can configure the hot deployment form the projects properties dialog box.
 
