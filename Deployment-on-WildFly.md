@@ -29,3 +29,4 @@ Finally you need to add an empty file with the name of your ear folder and the s
 
 /my-ear-application.ear.deploy
 
+After hat you can use the Manik-HotDeploy feature as described for GlassFish
