@@ -27,7 +27,14 @@ After you have deployed your web application the first time succesfully you can 
 
 Note! the directory for a hotdeploy configuration only exits if you have already deployed your application into your server. So you maybe need to deploy your application first!
 
-### How to configure a enterprise application (EAR)
+### WildFly Support
+If you are working with WildFly the autodeploy folder is located in :
+
+..[WILDFLY_INSTALL]/standalone/deployments/
+
+You need to check the option 'Explode Artifacts' and 'WildFly Support'. 
+
+## How to configure a enterprise application (EAR)
 If your project is an java enterprise project your maven project typical consists of different modules (called maven multi-module structure). The m2e Eclipse Plugin supports such a project structure and provides a separate project for each module. As you can see in the following example the project consists of the maven parent project and three modules (ear, ejb and web):
 
 ![](https://raw.githubusercontent.com/rsoika/manik-hot-deploy/master/images/14.092.png)
