@@ -1,5 +1,5 @@
 * [Home](Home)
 * [Installation](Installation)
 * [User Guide](UserGuide)
-* [JBoss/WildFly](Deployment-on-WildFly)
+* [JBoss/WildFly](JBoss---WildFly-Support)
 * [Development](Development)
