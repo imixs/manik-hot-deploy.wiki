@@ -26,4 +26,9 @@ When you copy an application artifact (.ear or .war) into that directory your se
 In different to autodeplyoment the hotdeplyoment (or incremental deployment) will not deploy the whole application but parts of your application which are updated or changed during development. This is a powerful feature which can save you a lot of time during development. Incremental deployment means, that in the moment when you are changing a web resource (like a .xhtml, .jsf or .css files) this change is immediately transferred into your deployed and running application. So there is no need to build and redeploy the application.
 
 
-[HowTo Install](Installation)
+# More Information
+* [Home](Home)
+* [Installation](Installation)
+* [User Guide](UserGuide)
+* [JBoss/WildFly](Deployment-on-WildFly)
+* [Development](Development)
