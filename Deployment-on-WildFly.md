@@ -1,5 +1,7 @@
 You can also use manik-hot-deploy for incremental deployment on WildFly. In differnt to GlassFish the content of an EAR artifact deployed on WildFly will not be automatically extracted. But to use the hot-deploy feature you need an extracted version of your EAR artefact in a folder with the sufix '.ear' with extracted WAR modules.
 
+manik-hot-deploy this feature called 'Exploce Artifacts'. This option can be selected together with the autodeployment path. See the next section for details when working with Maven EAR artifacts.
+
 ## How to extract a war module in an EAR
 
 Using maven it is easy to extract web modules (war) and not generate the zipped version of each module in a war file. Therefor simply add the following configuration into your EAR Plugin in pom.xml
@@ -18,15 +20,4 @@ Using maven it is easy to extract web modules (war) and not generate the zipped 
         
        ...
 
-
-Next you need to rename the target application folder with the sufix '.ear' and copy the folder into the wildfly /deployments/ folder. 
-
-Example:
-
-/my-ear-application.ear/
-
-Finally you need to add an empty file with the name of your ear folder and the sufix '.deploy'
-
-/my-ear-application.ear.deploy
-
-After hat you can use the Manik-HotDeploy feature as described for GlassFish
+This will include the unpacked versions of your war modules inside your EAR artifact.
