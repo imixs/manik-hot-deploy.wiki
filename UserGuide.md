@@ -51,6 +51,7 @@ Leave the 'hotdeploymet folder' empty and click 'OK' to apply your settings. Now
 
 in your ear or parent project node, the .ear file generated from the maven build process will be automatically moved into the autodeploy folder and Glassfish will start the deployment.
 
+### Hotdeployment for war modules
 To enable the hotdeployment feature you need to configure the manik-hot-deploy for your web module.
 
 From the manik property dialog choose the hotdeploy directory of your deployed ear application. This is the web module located inside your ear application folder For example if your ear application is named 'imixs-workflow-sample.ear' and your web module is named 'imixs-workflow-web-sample.war' the path in your Glassfish domain is:
