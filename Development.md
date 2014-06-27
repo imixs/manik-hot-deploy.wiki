@@ -34,3 +34,7 @@ So I think the best solution is that developers choose the target folder for the
 Since version 1.0.2 Manik provides a message console showing you which files are transferred to the target folder. This may help to see if your configuration works.
 
 Thanks to Alexander for that contribution.
+
+
+# Deployment on WildFly
+Since version 1.0.4 we now support also autodeployment and hotdeplyoment for WildFly!
