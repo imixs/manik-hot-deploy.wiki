@@ -1,0 +1,5 @@
+[Home](Home)
+[Installation](Installation)
+[Deployment on WildFly](Deployment-on-WildFly)
+[Development](Development)
+[How we compute the target folder](How-we-compute-the-target-folder)
