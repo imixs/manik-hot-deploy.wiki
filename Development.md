@@ -1,3 +1,5 @@
+The following sections containing information about the current development process.
+
 # How we compute the target folder
 
 **Wy we can't compute the application target folder?**
