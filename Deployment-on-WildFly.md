@@ -21,3 +21,5 @@ Using maven it is easy to extract web modules (war) and not generate the zipped 
        ...
 
 This will include the unpacked versions for all of your war modules inside your EAR artifact.
+
+See the [user guide](UserGuide) how to configure you project for hotdeployment.
