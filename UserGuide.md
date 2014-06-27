@@ -8,7 +8,7 @@ After you have [installed](Installation) the manik-hot-deploy plugin you can ena
 
 After you have enabled the manik-hot-deploy feature you can configure the hot deployment form the projects properties dialog box.
 
-### How to configure a simple web application (WAR)
+# How to configure a simple web application (WAR)
 If your project is simple web application (no enterprise archive - .ear) you can configure the autodeploy feature as also the hotdeployment in one step. In the manik property dialog choose the 'autodeployment folder' of your application server. For Glassfish this is the folder autodeploy located in your domain - e.g.:
 
 ..[GLASSFISH_INSTALL]/glassfish/domains/domain1/autodeploy/
@@ -34,7 +34,7 @@ If you are working with WildFly the autodeploy folder is located in :
 
 You need to check the option 'Explode Artifacts' and 'WildFly Support'. 
 
-## How to configure a enterprise application (EAR)
+# How to configure a enterprise application (EAR)
 If your project is an java enterprise project your maven project typical consists of different modules (called maven multi-module structure). The m2e Eclipse Plugin supports such a project structure and provides a separate project for each module. As you can see in the following example the project consists of the maven parent project and three modules (ear, ejb and web):
 
 ![](https://raw.githubusercontent.com/rsoika/manik-hot-deploy/master/images/14.092.png)
