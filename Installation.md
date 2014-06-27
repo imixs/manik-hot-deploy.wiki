@@ -8,6 +8,12 @@ Simply add the following update site to the list of software repositories:
 
 http://www.imixs.org/manik.updatesite/
 
+and select the plugin to be installed.
+
+![https://raw.githubusercontent.com/rsoika/manik-hot-deploy/master/images/screen01.png](https://raw.githubusercontent.com/rsoika/manik-hot-deploy/master/images/screen01.png)
+
+
+
 It is recommended to install also the m2Eclipse Plugin
 
 
