@@ -1,6 +1,5 @@
-The "Manik Hot deploy" plugin provides both deployment modes - the autodeployment and also the hotdeployment. It takes only some seconds to configure the plugin for your maven project and you can use it for simple web applications as also for enterprise applications (.ear) with a mulit-module structure. The following section shows how to use the manik-hot-deploy plugin in your eclipse IDE. The Plugin was designed to be used in conjunction with a maven project structure, but it can also be used independent from maven.
+The "Manik Hot deploy" plugin provides both deployment modes - the autodeployment and also the hotdeployment. It takes only some seconds to configure the plugin for your maven project and you can use it for simple web applications as also for enterprise applications (.ear) with a mulit-module structure. The following section shows how to install and use the manik-hot-deploy plugin in your eclipse IDE. The Plugin was designed to be used in conjunction with a maven project structure, but it can also be used independent from maven.
 
-## Installation
 The manik-hot-deploy plugin can be installed with the eclipse software install feature.
 
 Help > install new Software...
