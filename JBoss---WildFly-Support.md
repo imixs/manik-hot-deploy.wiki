@@ -27,3 +27,28 @@ Using maven it is easy to extract web modules (war) and not generate the zipped 
 This will include the unpacked versions for all of your war modules inside your EAR artifact.
 
 See the [user guide](UserGuide) how to configure you project for hotdeployment.
+
+
+## Caching of static content in WildFly 
+
+In general the hot-deployment of JSF/JSP pages works well in WildFly. But if you change static resources the web container will not reload such content. So it seems that hotdeployment is not working e.g. for css files.
+To avoid this behavior your can use the following trick to give the browser to reload css files in a JSF application.
+
+Add in faces-config.xml a managed bean for the java.util.Date class:
+
+    <managed-bean>
+    	<managed-bean-name>currentDate</managed-bean-name>
+    	<managed-bean-class>java.util.Date</managed-bean-class>
+    	<managed-bean-scope>request</managed-bean-scope>
+    </managed-bean>
+
+Now you can use this bean to add a timestamp to css resources defined in a JSF header: 
+
+    <h:head>
+      .....
+    	<!--  disable caching -->
+    	<link type="text/css"
+    		href="#{facesContext.externalContext.requestContextPath}/layout/css/theme.css?time=#{currentDate.time}"
+    		rel="stylesheet" />
+      ...
+    </h:head>
