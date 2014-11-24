@@ -31,24 +31,5 @@ See the [user guide](UserGuide) how to configure you project for hotdeployment.
 
 ## Caching of static content in WildFly 
 
-In general the hot-deployment of JSF/JSP pages works well in WildFly. But if you change static resources the web container will not reload such content. So it seems that hotdeployment is not working e.g. for css files.
-To avoid this behavior your can use the following trick to give the browser to reload css files in a JSF application.
-
-Add in faces-config.xml a managed bean for the java.util.Date class:
-
-    <managed-bean>
-    	<managed-bean-name>currentDate</managed-bean-name>
-    	<managed-bean-class>java.util.Date</managed-bean-class>
-    	<managed-bean-scope>request</managed-bean-scope>
-    </managed-bean>
-
-Now you can use this bean to add a timestamp to css resources defined in a JSF header: 
-
-    <h:head>
-      .....
-    	<!--  disable caching -->
-    	<link type="text/css"
-    		href="#{facesContext.externalContext.requestContextPath}/layout/css/theme.css?time=#{currentDate.time}"
-    		rel="stylesheet" />
-      ...
-    </h:head>
+In general the hot-deployment of JSF/JSP pages works well in WildFly. But if you change static resources the web container will not reload such content. The reason is that wildfly/undertow is using a buffer cache for caching content, such as static files.  I did not find a solution so far.
+See: https://developer.jboss.org/message/911370
