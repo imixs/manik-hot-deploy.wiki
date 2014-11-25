@@ -31,5 +31,4 @@ See the [user guide](UserGuide) how to configure you project for hotdeployment.
 
 ## Caching of static content in WildFly 
 
-In general the hot-deployment of JSF/JSP pages works well in WildFly. But if you change static resources the web container will not reload such content. The reason is that wildfly/undertow is using a buffer cache for caching content, such as static files.  I did not find a solution so far.
-See: https://developer.jboss.org/message/911370
+Since version 8.1.0 WildFly uses a caching mechanism which avoided that static resources (like css files) were reloaded correctly by the web container after a hot-deploy. This issue is fixed in WildFly Version 8.2.0.Final
