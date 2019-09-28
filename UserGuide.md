@@ -34,6 +34,12 @@ If you are working with WildFly the autodeploy folder is located in :
 
 You need to check the option 'Explode Artifacts' and 'WildFly Support'. 
 
+### Payara Autodeploy Support
+
+To enable the autodeploy feature in Payara you have to set autodeploy-enabled=true in the _das-config_ section of the domain.xml file.
+
+    <das-config dynamic-reload-enabled="true" autodeploy-enabled="true"></das-config>
+
 ## How to configure a enterprise application (EAR)
 If your project is an java enterprise project your maven project typical consists of different modules (called maven multi-module structure). The m2e Eclipse Plugin supports such a project structure and provides a separate project for each module. As you can see in the following example the project consists of the maven parent project and three modules (ear, ejb and web):
 
